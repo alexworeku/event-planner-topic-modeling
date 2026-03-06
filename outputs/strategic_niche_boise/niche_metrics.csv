@@ -1,0 +1,3 @@
+niche,market_volume,avg_sentiment,competitor_saturation,demand_norm,dissatisfaction_norm,saturation_norm,opportunity_score
+Destination Weddings,1567,0.2192,101,1.0,0.39039999999999997,1.0,0.63664
+Corporate Retreats,370,0.6284,93,0.23611997447351626,0.18579999999999997,0.9207920792079208,0.19497117535557

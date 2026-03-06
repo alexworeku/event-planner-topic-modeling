@@ -1,0 +1,8 @@
+topic_id,topic_size,top_terms,destination_weight,corporate_weight,topic_hint
+0,8032,"hotel, clean, breakfast, bar, bed, desk, chicken, wed, eat, salad",0.051,0.0,destination-leaning
+1,315,"barbara, santa, santa barbara, animal, exhibit, adult, beach, play, museum, hotel",0.058,0.0,destination-leaning
+2,234,"pizza, sauce, slice, cheese, topping, beer, eat, pepperoni, wing, oven",0.0,0.0,mixed
+3,137,"tour, boat, history, beer, wine, ticket, knowledgeable, bus, captain, tast",0.0,0.0,mixed
+4,111,"ice cream, ice, cream, flavor, chocolate, scoop, vanilla, dessert, topping, caramel",0.0,0.0,mixed
+5,101,"deliver, wed, delivery, rose, mother, birthday, sent, sister, daughter, design",0.0,0.0,mixed
+6,98,"cake, crab, chocolate, dessert, bakery, flavor, butter, velvet, sweet, flavour",0.0,0.0,mixed

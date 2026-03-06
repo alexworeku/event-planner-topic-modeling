@@ -1,0 +1,7 @@
+topic_id,top_terms,destination_weight,corporate_weight,topic_hint
+0,"order, time, food, just, day, like, good, flower, wed, look, work, great",44.136,93.44,corporate-leaning
+1,"service, customer, customer service, food, time, great, day, person, just, price, year, told",66.033,91.217,corporate-leaning
+2,"boise, great, hotel, stay, staff, place, bar, downtown, friendly, modern, restaurant, room",1103.537,54.06,destination-leaning
+3,"food, great, place, kid, good, party, balloon, taco, amaz, time, deliciou, best",0.839,85.023,corporate-leaning
+4,"room, breakfast, stay, nice, hotel, clean, bed, good, free, staff, friendly, comfortable",1007.487,92.383,destination-leaning
+5,"room, stay, hotel, night, like, check, place, desk, bed, didn, just, clean",1131.968,10.878,destination-leaning

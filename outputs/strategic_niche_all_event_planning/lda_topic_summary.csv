@@ -1,0 +1,7 @@
+topic_id,top_terms,destination_weight,corporate_weight,topic_hint
+0,"order, service, time, food, wait, ask, just, minute, customer, said, person, table",77.735,105.055,corporate-leaning
+1,"food, great, place, good, service, drink, bar, time, love, really, nice, beer",257.369,152.948,destination-leaning
+2,"hotel, room, stay, staff, nice, great, breakfast, clean, location, friendly, area, pool",6273.258,492.189,destination-leaning
+3,"room, hotel, stay, night, check, like, desk, bed, place, just, didn, floor",5253.321,253.78,destination-leaning
+4,"time, wed, day, great, event, fun, work, kid, just, did, party, look",283.705,410.36,corporate-leaning
+5,"good, order, food, chicken, like, place, salad, just, cheese, sauce, deliciou, really",72.611,342.667,corporate-leaning
